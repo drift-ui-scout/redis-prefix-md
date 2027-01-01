@@ -1,0 +1,1 @@
+Counts Redis key prefixes listed in a Markdown table file argument, skipping # comment lines and reporting threshold breaches via stderr and exit code.
