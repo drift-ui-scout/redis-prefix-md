@@ -1,0 +1,9 @@
+__pycache__/
+.env.*.local
+.env.local
+.pytest_cache/
+*.bak
+*.test
+bin/
+dist/
+node_modules/
